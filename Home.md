@@ -3,7 +3,7 @@
 
 [[Network Management]]
 
-[[Project Time]]
+[[Project Time 1]]
 
 [[Demos Due, Linux Containers]]
 
@@ -15,7 +15,7 @@
 
 [[Advanced File Services]]
 
-[[Project Time]]
+[[Project Time 2]]
 
 [[Advanced Group Policy]]
 

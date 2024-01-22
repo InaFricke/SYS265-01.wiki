@@ -1,3 +1,133 @@
 WAN IP: `10.0.17.104`
 
 Upstream GW: `10.0.17.2`
+
+# Phase 1
+
+1. Cableing (Set WAN or LAN Interface)
+
+2. Configure Interfaces
+
+
+## FW1
+
+1. Add network addapter for LAN 
+
+2. do not use DHCP set 
+
+`WAN IP to 10.0.17.104`
+
+`Upstream WAN GW 10.0.17.2`
+
+`LAN IP to 10.0.5.2`
+
+http://10.0.5.2/
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/0ac8d45b-0dd1-4671-866c-91f881fad359)
+
+Ping google.com to check
+
+
+## wks01
+
+1. 
+
+IP `10.0.5.100/24`
+
+DNS 10.0.5.2
+
+2. FW config for DNS
+
+3. change hostname `sysdm.cpl`
+
+name: wks01-ina
+
+add 2 user accounts
+
+user
+
+username:dog
+
+password:roxi
+
+Local Admin (change account type to Admin)
+
+username:bigdog
+
+password:roxi
+
+
+### Finish Firewall config
+
+* hostname: fw01
+* domain: ina.local
+* DNS: 8.8.8.8
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/c81b9553-c051-4d04-99dd-8988b1a1bd89)
+
+Uncheck block private networks on step 4
+
+Admin password: Roxi
+
+Check that WKS now can search champlain.edu
+
+## AD
+
+Change Password: HappySky11!
+
+sconfig: 
+enter 1
+
+enter
+S
+
+enter info
+
+enter 2
+
+enter 4
+
+Network Settings
+	IP:  10.0.5.5
+	Netmask: 255.255.255.0
+	Gateway: 10.0.5.2
+	Preferred DNS: 10.0.5.2
+Computer Name:  ad01-ina
+
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/717b7c52-f2bc-4cc3-8c1d-ea2cce52e4e0)
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/7720b43f-05db-4500-b163-b77da40631bd)
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/85c049fc-60ef-4fb9-9f2d-edb78147a2dd)
+
+after restart run `whoami`
+
+ina/administrator
+
+
+## MGMT01
+
+NOT WORKING
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/b8b8cdd1-81cd-4b4b-8f79-2e38c71d3887)
+
+Using sconfig from command prompt, make updates manual (FAIL)
+
+MGMT01 should have the IP address of 10.0.5.10
+
+gateway of 10.0.5.2
+
+DNS should be set to the IP of ad01(10.0.5.5) 
+
+Hostname should be mgmt01-ina
+
+Join it to ina.local
+
+1. change password
+## web01
+
+1. network addapter LAN
+
+2. 
+
+# Phase 2

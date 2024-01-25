@@ -105,7 +105,7 @@ after restart run `whoami`
 
 ina/administrator
 
-Should be 127.0.0.1
+On AD DNS Should be set to 127.0.0.1
 
 <img width="383" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/56c9ec89-4297-4d43-8c51-1a2753e5e50a">
 
@@ -132,12 +132,30 @@ Join it to ina.local
 
 <img width="405" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/7952ea32-2a4e-4170-8c27-c9d54f6e94de">
 
-To login as domain admin do "Adminstrator@ina"
+### To login as domain admin do `Adminstrator@ina`
+
+
 At this point every computer can point to 10.0.5.5
 
-Pin GUIs to taskbar 
+1. On WKS change DNS to 10.0.5.5
 
-add ad01 as a server
+2. Join WKS to the INA.local domain using the `Administrator@ina ` 
+
+# Eastman HINT Pin GUIs to taskbar 
+
+# Add roles and features for MGTM
+
+1. Defaults
+
+2. 
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/b9ba4775-f745-424a-b45c-871060f6d60b)
+
+3. Complete install 
+
+4. After configuring roles and features add ad01 as a server Right click all servers and add server
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/7c24dc90-c549-48c8-aa45-7e5f63bee75a)
+
 
 ## web01
 

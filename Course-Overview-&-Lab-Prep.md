@@ -124,6 +124,12 @@ Hostname should be mgmt01-ina
 Join it to ina.local
 
 1. change password
+
+
+<img width="405" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/7952ea32-2a4e-4170-8c27-c9d54f6e94de">
+
+
+
 ## web01
 
 1. network addapter LAN

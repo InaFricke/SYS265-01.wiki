@@ -135,11 +135,14 @@ Join it to ina.local
 ### To login as domain admin do `Adminstrator@ina`
 
 
-At this point every computer can point to 10.0.5.5
+### At this point every computer can point to 10.0.5.5
 
 1. On WKS change DNS to 10.0.5.5
 
 2. Join WKS to the INA.local domain using the `Administrator@ina ` 
+
+
+
 
 # Eastman HINT Pin GUIs to taskbar 
 
@@ -161,6 +164,10 @@ At this point every computer can point to 10.0.5.5
 
 1. network addapter LAN
 
-2. 
+2. IP: 10.0.5.15/24
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/709ddef9-34d6-4702-8a28-f4d9baedb38b)
+
+3. Renamed web01-ina
 
 # Phase 2

@@ -105,6 +105,10 @@ after restart run `whoami`
 
 ina/administrator
 
+Should be 127.0.0.1
+
+<img width="383" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/56c9ec89-4297-4d43-8c51-1a2753e5e50a">
+
 
 ## MGMT01
 
@@ -128,7 +132,12 @@ Join it to ina.local
 
 <img width="405" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/7952ea32-2a4e-4170-8c27-c9d54f6e94de">
 
+To login as domain admin do "Adminstrator@ina"
+At this point every computer can point to 10.0.5.5
 
+Pin GUIs to taskbar 
+
+add ad01 as a server
 
 ## web01
 

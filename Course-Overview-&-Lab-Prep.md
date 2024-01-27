@@ -191,9 +191,9 @@ Login: ina.fricke-adm@ina.local
 
 ### Ask Proffecor
 
-1. why didn't the a record automatically update the ptr records?
 
 2. Why can't mgmt ping wks and vice versa
+
 
 3. why didn't this command work
 <img width="415" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/a25e9007-e51c-4564-8339-ca83f4ba1c9d">
@@ -206,8 +206,11 @@ PTR records are not showing up as a record type
 
 <img width="429" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/e8626342-e3c6-4bb0-a3d2-9e50135df311">
 
+Why cant I run PowerShell as administration in my ina.fricke-adm
 
-# N/A
+why cant I log in to pfsense?
+
+# N/A (How to I reset)
 ## web01
 
 1. network addapter LAN

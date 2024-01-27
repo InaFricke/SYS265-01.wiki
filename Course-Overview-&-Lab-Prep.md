@@ -198,6 +198,13 @@ Login: ina.fricke-adm@ina.local
 3. why didn't this command work
 <img width="415" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/a25e9007-e51c-4564-8339-ca83f4ba1c9d">
 
+<img width="423" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/3c078e1a-ac52-4c95-af7b-b1385c4f0d39">
+PTR records are not showing up as a record type
+
+4. the command is now working but it does not seem right it is missing fw01-ina
+<img width="411" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/29eda16e-cc4f-4af7-85d0-ea5b66987c92">
+
+<img width="429" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/e8626342-e3c6-4bb0-a3d2-9e50135df311">
 
 
 # N/A

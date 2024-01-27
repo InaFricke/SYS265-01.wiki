@@ -160,6 +160,47 @@ Join it to ina.local
 ![image](https://github.com/InaFricke/SYS265-01/assets/112408740/7c24dc90-c549-48c8-aa45-7e5f63bee75a)
 
 
+# Messed something up?
+1. Update A records
+
+2. reverse
+
+
+# Domain Users
+
+Using Active Directory Users and Computers, create the following named users
+ina.fricke (normal user)
+PW: RoxiRa1l
+Login: ina.fricke@ina.local
+
+
+
+ina.fricke-adm (named domain admin)
+
+PW: RoxiRa1l
+Login: ina.fricke-adm@ina.local
+
+<img width="205" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/6f8b70e7-104a-4090-81df-c8374c676f60">
+
+ Add your -adm account to the Domain Admins group
+
+
+
+
+# Phase 2
+
+### Ask Proffecor
+
+1. why didn't the a record automatically update the ptr records?
+
+2. Why can't mgmt ping wks and vice versa
+
+3. why didn't this command work
+<img width="415" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/a25e9007-e51c-4564-8339-ca83f4ba1c9d">
+
+
+
+# N/A
 ## web01
 
 1. network addapter LAN
@@ -170,4 +211,3 @@ Join it to ina.local
 
 3. Renamed web01-ina
 
-# Phase 2

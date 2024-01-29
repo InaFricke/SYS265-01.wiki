@@ -209,7 +209,19 @@ PTR records are not showing up as a record type
 Why cant I run PowerShell as administration in my ina.fricke-adm
 
 why cant I log in to pfsense?
+admin
 
-# N/A (How to I reset)
+roxi
+
+# Trouble shooting
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/441ace6f-164c-48a3-aca9-943954a6b104)
+
+On wks and mgmt open firewall rules and enable file and printer sharing for ICMPv4
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/f41c88bd-490c-427c-88d0-6945b7cf200b)
+
+Made my ina.fricke-adm a member of the Domain Admins group
+
 
 

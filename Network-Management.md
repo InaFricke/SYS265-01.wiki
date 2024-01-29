@@ -93,4 +93,40 @@ SNMP Trap/Inform
 
 4. Command line tests
 
+# START LAB
+
+
+###  Web01-ina
+
+2. IP: 10.0.5.200/24
+
+3. wheel member 
+
+user: bigdog 
+
+PW: Roxi
+
+### nmon01-ina
+
+IP: 10.0.5.11/24
+
+DNS’s IP: 10.0.5.5
+
+Add domain to the search suffix in network
+
+Change hostname: nmon01-ina
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/6349d662-41c1-4ff7-90fd-87d2da79fe69)
+
+DNS records
+
+Sudo named user: 
+
+username: bigdog
+PW: Roxi
+
+Disable root SSH `sudo vi /etc/ssh/sshd_conf ig` `change yes to no and delete #, :wq`
+
+manage your sudo account via PuTTY or Powershell/SSH from mgmt01 
+
 

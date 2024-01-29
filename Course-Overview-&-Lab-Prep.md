@@ -211,13 +211,5 @@ Why cant I run PowerShell as administration in my ina.fricke-adm
 why cant I log in to pfsense?
 
 # N/A (How to I reset)
-## web01
 
-1. network addapter LAN
-
-2. IP: 10.0.5.15/24
-
-![image](https://github.com/InaFricke/SYS265-01/assets/112408740/709ddef9-34d6-4702-8a28-f4d9baedb38b)
-
-3. Renamed web01-ina
 

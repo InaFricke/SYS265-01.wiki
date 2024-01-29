@@ -221,7 +221,7 @@ On wks and mgmt open firewall rules and enable file and printer sharing for ICMP
 
 ![image](https://github.com/InaFricke/SYS265-01/assets/112408740/f41c88bd-490c-427c-88d0-6945b7cf200b)
 
-Made my ina.fricke-adm a member of the Domain Admins group
+Made my ina.fricke-adm a member of the Domain Admins group (not administrators)
 
 
 

@@ -197,4 +197,7 @@ Cannot ssh will not recoginze it but I can see it is installed
 ![image](https://github.com/InaFricke/SYS265-01/assets/112408740/0b898901-9d15-4bad-87f5-59a9c7a2ff70)
 
 
-2. 
+2. Add ina.fricke-adm@ina to wheel group
+
+<img width="303" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/832a3015-169d-4550-88fc-3d4e61002d45">
+

@@ -169,6 +169,11 @@ Had to run as sudo now it is a member of ina.local!
 
 ![image](https://github.com/InaFricke/SYS265-01/assets/112408740/d23c1e01-4202-4629-8338-5fa0ceafd014)
 
+ina.fricke-adm@ina
+
+<img width="365" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/ab9efe46-4932-44b8-ba2e-10024e825725">
+
+
 ### Error
 
 nothing was pinging 

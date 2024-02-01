@@ -120,9 +120,10 @@ Change hostname: nmon01-ina
 
 DNS records
 
-Sudo named user: 
+Sudo named user
 
 username: bigdog
+
 PW: Roxi
 
 Disable root SSH `sudo vi /etc/ssh/sshd_conf ig` `change yes to no and delete #, :wq`

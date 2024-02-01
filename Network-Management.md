@@ -155,9 +155,26 @@ Disable root SSH `sudo vi /etc/ssh/sshd_conf ig` `change yes to no and delete #,
 
 manage your sudo account via PuTTY or Powershell/SSH from mgmt01 
 
+### Join AD
+
+1. 
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/2b2386d3-474b-4a4c-b824-2f257677b751)
+
+2.
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/b51f1325-003e-4e5f-a720-61a243f9a750)
+
+Neither user is authorized???
 ### Error
 
 nothing was pinging 
 realized it was cabled to wan
 switched now pings work
 
+### SSH ERROR
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/94527ab0-076f-445d-b2af-5f535fccd8cf)
+
+Cannot ssh will not recoginze it but I can see it is installed
+
+### Logging in as ina.fricke-adm not working
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/2e6515b4-687b-4b1d-a64f-208f9e1bbd13)

@@ -164,6 +164,11 @@ manage your sudo account via PuTTY or Powershell/SSH from mgmt01
 ![image](https://github.com/InaFricke/SYS265-01/assets/112408740/b51f1325-003e-4e5f-a720-61a243f9a750)
 
 Neither user is authorized???
+
+Had to run as sudo now it is a member of ina.local!
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/d23c1e01-4202-4629-8338-5fa0ceafd014)
+
 ### Error
 
 nothing was pinging 
@@ -178,3 +183,13 @@ Cannot ssh will not recoginze it but I can see it is installed
 
 ### Logging in as ina.fricke-adm not working
 ![image](https://github.com/InaFricke/SYS265-01/assets/112408740/2e6515b4-687b-4b1d-a64f-208f9e1bbd13)
+
+
+## Install SNMP on nmon01-ina 
+
+1. nslookup
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/0b898901-9d15-4bad-87f5-59a9c7a2ff70)
+
+
+2. 

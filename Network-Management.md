@@ -106,6 +106,31 @@ user: bigdog
 
 PW: Roxi
 
+Ping reply from mgmt01-ina
+
+### SNMP
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/adecab31-6cdc-43b7-a51b-1d6980dd273b)
+
+1. Browse to Services | SNMP.
+
+2. Check Enable SNMP Daemon.
+
+3. Leave Polling Port set to the default of UDP 161.
+
+4. Specify a System Location (lakeside?)
+
+5. Specify a System Contact. (ina fricke)
+
+6. community string SYS265
+
+7. Interface binding LAN
+
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/eec7d507-5e04-4ddd-b4f6-8eb380fed36c)
+
+the red arrow restarts the service
+
 ### nmon01-ina
 
 IP: 10.0.5.11/24
@@ -130,4 +155,9 @@ Disable root SSH `sudo vi /etc/ssh/sshd_conf ig` `change yes to no and delete #,
 
 manage your sudo account via PuTTY or Powershell/SSH from mgmt01 
 
+### Error
+
+nothing was pinging 
+realized it was cabled to wan
+switched now pings work
 

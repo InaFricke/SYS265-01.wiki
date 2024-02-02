@@ -1,4 +1,6 @@
 
+https://linuxize.com/post/how-to-add-user-to-sudoers-in-centos/
+
 # Network Management
 
 This implies that you are actually and proactively managing resources connected to your network and not waiting for problems. Proactive versus reactive response to many system problems and issues.

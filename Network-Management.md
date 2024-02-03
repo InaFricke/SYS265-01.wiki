@@ -206,5 +206,7 @@ Cannot ssh will not recoginze it but I can see it is installed
 <img width="195" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/6045adb7-03e3-422e-b751-405a1e79dcc1">
 
 
+<img width="195" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/2b25348e-4233-4ee7-9481-f2741ddec67d">
+<img width="263" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/67627123-d0e1-4b30-ad84-c8ff026271e8">
 
 

@@ -203,3 +203,8 @@ Cannot ssh will not recoginze it but I can see it is installed
 
 <img width="303" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/832a3015-169d-4550-88fc-3d4e61002d45">
 
+<img width="195" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/6045adb7-03e3-422e-b751-405a1e79dcc1">
+
+
+
+

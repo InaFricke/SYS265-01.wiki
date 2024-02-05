@@ -283,5 +283,13 @@ to delete `truncate -s 0 snmpd.conf`
 ![image](https://github.com/InaFricke/SYS265-01/assets/112408740/df02fbe5-4bab-4241-83fd-56638bf259b6)
 
 
+# Install SNMP on AD
 
+1. right click AD and select install roles and features
+
+2. under features select SNMP service
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/17147d60-0a1c-4364-ba9f-0d804cac6dd6)
+
+# Install SNMP Tools on MGMT01
 

@@ -300,7 +300,14 @@ to delete `truncate -s 0 snmpd.conf`
 
 2. under features select SNMP service
 
-![image](https://github.com/InaFricke/SYS265-01/assets/112408740/17147d60-0a1c-4364-ba9f-0d804cac6dd6)
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/1d17d1c9-a9b0-4eb1-bd0c-50ff58476e79)
+
+
 
 # Install SNMP Tools on MGMT01
+
+1. remote administration tools
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/f353c4e5-fabe-46bd-99ac-9531f37b6b05)
+
 

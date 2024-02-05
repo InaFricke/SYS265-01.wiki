@@ -236,5 +236,19 @@ usermod -aG wheel ina
 
 ![image](https://github.com/InaFricke/SYS265-01/assets/112408740/4222ffa7-ad3f-4127-8362-90ad923b1780)
 
+to delete `truncate -s 0 snmpd.conf`
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/25f9ad5f-34e7-4338-8858-4a73067956cb)
+
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/185dff94-ad08-4a3f-b4f5-1fe0ca1a77e9)
+
+6.
+
+`systemctl enable snmpd`
+`systemctl start snmpd`
+`systemctl status snmpd`
+
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/120fa0eb-1a9e-493f-b31c-392dc70ced10)
 
 

@@ -251,4 +251,33 @@ to delete `truncate -s 0 snmpd.conf`
 
 ![image](https://github.com/InaFricke/SYS265-01/assets/112408740/120fa0eb-1a9e-493f-b31c-392dc70ced10)
 
+#nmon01-ina
+
+1. 
+`useradd ina.fricke`
+
+`passwd ina.fricke` Roxi
+
+`usermod -aG wheel ina.fricke`
+
+2. ssh in and install snmpd
+
+3. run nslookup for fw and 
+
+`snmpwalk -Os -c SYS265 -v2c fw01-ina system`
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/5a52fad9-9b01-42cb-85f4-ae805b086f73)
+
+
+4. Firewall
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/d42269b7-9dde-44d6-9872-24f6d9b3243a)
+
+`sudo firewall-cmd --permanent --add-port=161/udp`
+
+`sudo firewall-cmd --reload`
+
+`sudo firewall-cmd --query-port=161/udp`
+
+
 

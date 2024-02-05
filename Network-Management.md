@@ -251,7 +251,7 @@ to delete `truncate -s 0 snmpd.conf`
 
 ![image](https://github.com/InaFricke/SYS265-01/assets/112408740/120fa0eb-1a9e-493f-b31c-392dc70ced10)
 
-#nmon01-ina
+# nmon01-ina
 
 1. 
 `useradd ina.fricke`
@@ -267,6 +267,17 @@ to delete `truncate -s 0 snmpd.conf`
 `snmpwalk -Os -c SYS265 -v2c fw01-ina system`
 
 ![image](https://github.com/InaFricke/SYS265-01/assets/112408740/5a52fad9-9b01-42cb-85f4-ae805b086f73)
+
+### ERROR cannot find web01-ina
+
+1. history command told me I Installed the client snmp 
+
+2. Uninstall
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/ab8e1968-e773-4d89-ab7d-5e439a5641f7)
+
+3. sudo yum install net-snmp-utils (server now not client)
+
 
 
 4. Firewall

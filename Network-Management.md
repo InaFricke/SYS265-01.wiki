@@ -279,5 +279,9 @@ to delete `truncate -s 0 snmpd.conf`
 
 `sudo firewall-cmd --query-port=161/udp`
 
+5. 
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/df02fbe5-4bab-4241-83fd-56638bf259b6)
+
+
 
 

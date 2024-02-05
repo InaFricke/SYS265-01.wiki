@@ -210,3 +210,31 @@ Cannot ssh will not recoginze it but I can see it is installed
 <img width="263" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/67627123-d0e1-4b30-ad84-c8ff026271e8">
 
 
+# web01-ina
+
+1. add to domain through host and PTR records
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/64aad28d-16bf-435a-bd24-856caca42355)
+
+2. Disable root login
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/176f03a7-0171-40c7-b331-79660d6e5d63)
+
+3. Restart sshd
+
+`sudo systemctl restart sshd`
+
+4. useradd ina
+user passwd ina Roxi
+usermod -aG wheel ina
+
+
+4. Install SNMP through ssh
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/63a5fe17-ff97-4932-87e0-b96e2589901a)
+
+5. Edit copy of snmpd.config
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/4222ffa7-ad3f-4127-8362-90ad923b1780)
+
+
+

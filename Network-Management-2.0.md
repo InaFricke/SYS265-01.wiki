@@ -69,10 +69,21 @@ From nmon01, find out how much snmp information is available.  In this case, 120
 
 ### Capturing snmp packets nmon01->web01
 
+1. Start tdp dump capture
+
+2. Run snmpwalk for web01-ina on nmon
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/6337c096-9f7b-4bb4-94f3-1390fc597d38)
+
+3. Results should populate!
 
 On web01, run [tcpdump](https://www.tcpdump.org/manpages/tcpdump.1.html) listening to your primary interface, port 161 (udp/tcp), capturing 10 packets and dumping the packets in [ASCII](https://en.wikipedia.org/wiki/ASCII) format.
 
-On nmon=01, run your previous system query against web01.
+
+
+
+
+
 
 
 

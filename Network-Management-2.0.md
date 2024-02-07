@@ -1,3 +1,15 @@
+## 3 topics/articles from the lecture/lab that you were unfamiliar with 
+
+Article 1:
+
+Article 2:
+
+Article 3:
+
+
+
+
+
 # Network Management
 
 This implies that you are actually and proactively managing resources connected to your network and not waiting for problems. Proactive versus reactive response to many system problems and issues.
@@ -54,19 +66,19 @@ Management Information Base (MIB)
 
 - SNMP Compliant systems map OIDS to system parameters such that someone can query the system L
 
-## Ports and Protocals
+## Ports Protocolscals
 
 Example
 
 pfSense supports SNMP
 When enabled, it will listen for requests to port 161/UDP.
-An external system (typically a management system) will use an SNMP client to query fw01 for SNMP based information.
+An external system (typically a management system) will use an SNMP client to query fw01 forSNMP-basedd information.
 This is a Client->Server Pull Method.  
 SNMP Get/Set Requests
 
 ## Traps
 
-An alternative is to set a condition on the SNMP enabled device, where when a certain threshold is reached (ex: CPU temperature)
+An alternative is to set a condition on theSNMP-enabledd device, where when a certain threshold is reached (ex: CPU temperature)
 The device will send an SNMP Trap to a management system listening on UDP/162 for a more proactive response
 SNMP Trap/Inform
 

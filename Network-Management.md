@@ -1,103 +1,6 @@
 
 https://linuxize.com/post/how-to-add-user-to-sudoers-in-centos/
 
-# Network Management
-
-This implies that you are actually and proactively managing resources connected to your network and not waiting for problems. Proactive versus reactive response to many system problems and issues.
-
-Systems can be queried about their general health:
-
-CPU Utilization, Disk Utilization and Status, Temperature, Memory, etc
-
-
-## Various Methods
-
-- SNMP
-
-- Proprietary Agents
-
-- Log Centric Systems
-
-- Homegrown
-
-- We will
-
-
-## DNS
-
-1. DNS has 2 ports
-
-2. UDP 53
-
-3. TCP 53 (between 2 servers)
-
-Name resolution, records, zones
-
-## SNMP
-
-1. P stands for protocol
-
-2. 3 versions, 3rd is encrypted, 1 + 2 = not encrypted
-
-3. A community string is a password, sent in clear text and defaulted to "public", and is used to access Read-Only resources
-
-4. Version 3 supports Encryption, many legacy devices do not support v3
-
-### 3 main components
-
--Managed device
-
--SNMP Service/Agents (runs on the device)
-
--Network Management System
-
-Management Information Base (MIB)
-
-- Contains a Hierarchical List of Object Identifiers (OIDs)
-
-- SNMP Compliant systems map OIDS to system parameters such that someone can query the system L
-
-## Ports and Protocals
-
-Example
-
-pfSense supports SNMP
-When enabled, it will listen for requests to port 161/UDP.
-An external system (typically a management system) will use an SNMP client to query fw01 for SNMP based information.
-This is a Client->Server Pull Method.  
-SNMP Get/Set Requests
-
-## Traps
-
-An alternative is to set a condition on the SNMP enabled device, where when a certain threshold is reached (ex: CPU temperature)
-The device will send an SNMP Trap to a management system listening on UDP/162 for a more proactive response
-SNMP Trap/Inform
-
-
-
-`161 is for everyone`
-
-`162 is for me and you`
-
-# The Lab
-
-### SNMP agents 
-
-1. Enable existing SNMP agent on fw01
-
-2. Configure a management system in which to launch SNMP queries (nmon01)
-
-3. Install SNMP agents on:
-
-- ad01
-
-- web01
-
-4. Command line tests
-
-# START LAB
-
-
 ###  Web01-ina
 
 2. IP: 10.0.5.200/24
@@ -110,28 +13,6 @@ PW: Roxi
 
 Ping reply from mgmt01-ina
 
-### SNMP
-
-![image](https://github.com/InaFricke/SYS265-01/assets/112408740/adecab31-6cdc-43b7-a51b-1d6980dd273b)
-
-1. Browse to Services | SNMP.
-
-2. Check Enable SNMP Daemon.
-
-3. Leave Polling Port set to the default of UDP 161.
-
-4. Specify a System Location (lakeside?)
-
-5. Specify a System Contact. (ina fricke)
-
-6. community string SYS265
-
-7. Interface binding LAN
-
-
-![image](https://github.com/InaFricke/SYS265-01/assets/112408740/eec7d507-5e04-4ddd-b4f6-8eb380fed36c)
-
-the red arrow restarts the service
 
 ### nmon01-ina
 

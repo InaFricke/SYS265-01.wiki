@@ -43,12 +43,32 @@ Jailbreaking is the process of exploiting the flaws of a locked-down electronic 
 
 Snap shot
 
+Login:
+
+champuser
+
+Ch@mpl@1n!22
+
 * Set to LAN
 
 ![image](https://github.com/InaFricke/SYS265-01/assets/112408740/2e53bfcb-26d7-4c7b-a41a-41e2fc60371c)
 
-* Hostname
+
 * Network configuration
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/dc95af39-f5ec-43f9-bf05-faa95e29fe1d)
+
+
+###  Hostname
+
+`sudo nano /etc/hostname`
+
+1. enter `docker01-ina`
+
+2. sudo reboot
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/174c75fb-4ec4-485d-a3e5-9fc94bd8f8df)
+
 
 * Create a local user then power user
 * DNS records

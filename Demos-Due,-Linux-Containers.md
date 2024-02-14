@@ -56,8 +56,7 @@ Ch@mpl@1n!22
 
 * Network configuration
 
-![image](https://github.com/InaFricke/SYS265-01/assets/112408740/dc95af39-f5ec-43f9-bf05-faa95e29fe1d)
-
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/08ecdb0e-62a1-4bfb-8864-5891a0e6b9e5)
 
 ###  Hostname
 
@@ -70,10 +69,124 @@ Ch@mpl@1n!22
 ![image](https://github.com/InaFricke/SYS265-01/assets/112408740/174c75fb-4ec4-485d-a3e5-9fc94bd8f8df)
 
 
-* Create a local user then power user
+* Create a local user then a power user
+
+`sudo adduser ina`     pw: Roxi
+
+`sudo usermod aG sudo ina`
+
+`groups ina` to check if it worked
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/2eca795c-81bf-4206-8ee5-2e54c1c045a7)
+
+https://www.digitalocean.com/community/tutorials/how-to-add-and-delete-users-on-ubuntu-20-04
+
 * DNS records
-* Domain joined
+
+1. create a Host (A) record and check create associated pointer record
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/a1bc85a7-94b3-458d-a117-cf053225ef8c)
+
+
 * dissable root SSH
+
+`sudo nano  /etc/ssh/sshd_config`
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/333eedb3-929c-482c-969a-5b721a71c309)
+
+https://www.digitalocean.com/community/tutorials/how-to-disable-root-login-on-ubuntu-20-04
+
+
+* Domain joined
+
+YAYAYAY
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/2c3977ad-8fee-4243-af82-0f7041a7e395)
+
+
+# Install Docker
+
+1. sudo apt update
+
+2. sudo apt install apt-transport-https ca-certificates curl software-properties-common
+
+3. curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+
+this warning is ok it will be a different key everytime
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/88be99f6-f42d-4b17-b54a-b93d7484e1bb)
+
+4. sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable"
+
+press enter
+
+5. apt-cache policy docker-ce
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/0080cb05-9a8c-4ae3-88f5-7cee684462af)
+
+6. sudo apt install docker-ce
+
+7. sudo systemctl status docker
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/d4f46757-9ed3-4e70-ab0a-331f30e607aa)
+
+### Executing the Docker Command Without Sudo
+
+1. sudo usermod -aG docker ina
+
+2. su - ina
+
+3. Groups
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/4771cd55-493e-4472-8e27-788ba89092b9)
+
+### Helpfull Docker commands
+
+command syntax
+
+- docker [option] [command] [arguments]
+
+- docker (produces all subcommands)
+
+-  docker info (system-wide info)
+
+- docker {docker-subcommand} --help
+
+Used  the instructions for steps 1-3 
+
+(https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04)
+
+# Hello-world
+
+hello -world was not on installed on my docker. So docker contacted the Docker daemon and pulled the latest hello world image from the Docker Hub. It created a new container from the image and ran the executable that was steamed to me the docker client and outputed to the screen.
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/4cbaec5e-996b-40cb-b4bd-596a71a14e25)
+
+# Install Docker-Compose
+
+1. sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+
+2. sudo chmod +x /usr/local/bin/docker-compose
+
+3. docker-compose --version    (to verify)
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/e210c4cc-1468-4fd1-a0ef-acdfa4efc90b)
+
+
+### Roxi Rules
+
+1. The screenshot below shows the command pulling down an Arch Linux based docker image, it invokes it in a container, and runs /bin/echo "Roxi Rules The World '' before deleting the container (the --rm).
+
+2. ![image](https://github.com/InaFricke/SYS265-01/assets/112408740/d66e4580-2258-455b-a6ad-234445d8001b)
+
+### List images command
+
+You can list the downloaded images on docker01 via the following command.
+
+`docker images`
+
+
+
 
 ### Do a webapp (hub.docker.com)
 

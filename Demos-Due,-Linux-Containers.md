@@ -106,37 +106,37 @@ YAYAYAY
 
 # Install Docker
 
-1. sudo apt update
+1. `sudo apt update`
 
-2. sudo apt install apt-transport-https ca-certificates curl software-properties-common
+2. `sudo apt install apt-transport-https ca-certificates curl software-properties-common`
 
-3. curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+3. `curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`
 
 this warning is ok it will be a different key everytime
 
 ![image](https://github.com/InaFricke/SYS265-01/assets/112408740/88be99f6-f42d-4b17-b54a-b93d7484e1bb)
 
-4. sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable"
+4. `sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable"`
 
 press enter
 
-5. apt-cache policy docker-ce
+5. `apt-cache policy docker-ce`
 
 ![image](https://github.com/InaFricke/SYS265-01/assets/112408740/0080cb05-9a8c-4ae3-88f5-7cee684462af)
 
-6. sudo apt install docker-ce
+6. `sudo apt install docker-ce`
 
-7. sudo systemctl status docker
+7. `sudo systemctl status docker`
 
 ![image](https://github.com/InaFricke/SYS265-01/assets/112408740/d4f46757-9ed3-4e70-ab0a-331f30e607aa)
 
 ### Executing the Docker Command Without Sudo
 
-1. sudo usermod -aG docker ina
+1. `sudo usermod -aG docker ina`
 
-2. su - ina
+2. `su - ina`
 
-3. Groups
+3.` Groups`
 
 ![image](https://github.com/InaFricke/SYS265-01/assets/112408740/4771cd55-493e-4472-8e27-788ba89092b9)
 
@@ -144,13 +144,13 @@ press enter
 
 command syntax
 
-- docker [option] [command] [arguments]
+- `docker [option] [command] [arguments]`
 
-- docker (produces all subcommands)
+- `docker` (produces all subcommands)
 
--  docker info (system-wide info)
+-  `docker info` (system-wide info)
 
-- docker {docker-subcommand} --help
+- `docker {docker-subcommand} --help`
 
 Used  the instructions for steps 1-3 
 
@@ -164,11 +164,11 @@ hello -world was not on installed on my docker. So docker contacted the Docker d
 
 # Install Docker-Compose
 
-1. sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+1. `sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`
 
-2. sudo chmod +x /usr/local/bin/docker-compose
+2. `sudo chmod +x /usr/local/bin/docker-compose`
 
-3. docker-compose --version    (to verify)
+3. `docker-compose --version`    (to verify)
 
 ![image](https://github.com/InaFricke/SYS265-01/assets/112408740/e210c4cc-1468-4fd1-a0ef-acdfa4efc90b)
 
@@ -185,7 +185,33 @@ You can list the downloaded images on docker01 via the following command.
 
 `docker images`
 
+### Docker Arch Linux Container
 
+The following commands will:
+
+Print out the current version of Ubuntu on docker01.
+
+`cat /etc/lsb-release`
+
+Print out the current version of docker01's linux kernel.
+
+`echo "current kernal is: $(uname -a)"`
+
+Invoke a container of the stored Ubuntu image as well as an interactive bash command prompt.Print out the kernel being used by the Ubuntu container.
+
+`docker run -it archlinux /bin/uname -a`
+
+## Docker Web Application
+
+1. `docker run -d -P training/webapp python app.py`
+
+-d = detach (run container in the background and print container ID)
+
+-P = publish all (publish a exposed port(s) to random ports)
+
+<img width="545" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/837b1234-51cf-4bf6-94d9-08abb71ab5c2">
+
+<img width="544" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/9353a965-27a4-41a8-91d1-a87388d516b0">
 
 
 ### Do a webapp (hub.docker.com)

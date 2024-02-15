@@ -241,10 +241,29 @@ Docker has configured packet forwarding on your base OS.  In this case, traffic 
 
 4. `docker stop vigorous_newton`
 
-# Dockerized wordpress
+# Dockerized Wordpress
+
+1. `wget https://github.com/docker/awesome-compose/blob/master/wordpress-mysql/compose.yaml`
+
+<img width="543" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/489c1e67-d84d-4205-985e-9240f31627b4">
+
+2. `docker compose up -d`
+
+3. `docker ps`
 
 
+docker to work station through ssh 
+
+in wks get the download
+
+research commands that allow you to copy from destination to original machine 
+
+or secure copy 
 ### Do a webapp (hub.docker.com)
 
 - kali?
 -alpine
+
+image + yaml file
+
+get image running and then modify the yaml file 

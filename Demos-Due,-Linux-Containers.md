@@ -203,6 +203,8 @@ Invoke a container of the stored Ubuntu image as well as an interactive bash com
 
 ## Docker Web Application
 
+The following command will pull down the image, application and dependencies associated with a simple python web application.
+
 1. `docker run -d -P training/webapp python app.py`
 
 -d = detach (run container in the background and print container ID)
@@ -212,6 +214,34 @@ Invoke a container of the stored Ubuntu image as well as an interactive bash com
 <img width="545" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/837b1234-51cf-4bf6-94d9-08abb71ab5c2">
 
 <img width="544" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/9353a965-27a4-41a8-91d1-a87388d516b0">
+
+## Docker Networking
+
+1. `docker ps`    - lists docker containers
+
+<img width="584" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/69b056bb-6bfe-4d59-ab41-63a298809099">
+
+
+2. PrtX = 32768
+
+Docker has configured packet forwarding on your base OS.  In this case, traffic destined to host port PortX/tcp will be sent to the containerized application listening on 5000/tcp.  You will need to allow the port (32768/tcp) that shows up in docker ps through your firewalld firewall and reload.
+
+3. 
+
+`sudo ufw 32768/tcp`
+
+`sudo ufw enable`
+
+`sudo ufw reload`
+
+3. Will not work on mgmt but it does work on wks (I will not stop the test app untill told wks is ok)
+
+
+<img width="279" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/247c600b-6b2d-496d-ab91-ece8b87292e0">
+
+4. `docker stop vigorous_newton`
+
+# Dockerized wordpress
 
 
 ### Do a webapp (hub.docker.com)

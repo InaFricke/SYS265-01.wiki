@@ -255,7 +255,7 @@ wget did not work. I painfully copied the compose.yaml file
 
 3. `docker ps`
 
-<img width="534" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/6656f878-13b8-46a4-bc80-f33e216c86ff">
+<img width="899" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/5e8d0a76-b561-44be-9615-43478b13482a">
 
 
 ***
@@ -269,6 +269,8 @@ It is missing MySQL but maybe not because we named it mariadb:10.6.4-focal in co
 <img width="392" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/a60f36f5-83ce-49ff-a09e-46342971f3f7">
 
 I am still getting an error connection refused
+
+
 ***
 
 ssh stopped working I had to add port 22

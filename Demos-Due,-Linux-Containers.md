@@ -53,10 +53,19 @@ Ch@mpl@1n!22
 
 ![image](https://github.com/InaFricke/SYS265-01/assets/112408740/2e53bfcb-26d7-4c7b-a41a-41e2fc60371c)
 
+###  Network configuration
 
-* Network configuration
+`sudo vi/etc/netplan/00-installer-config.yaml`
+
 
 ![image](https://github.com/InaFricke/SYS265-01/assets/112408740/08ecdb0e-62a1-4bfb-8864-5891a0e6b9e5)
+
+
+`sudo netplan apply`
+
+
+https://www.serverlab.ca/tutorials/linux/administration-linux/how-to-configure-networking-in-ubuntu-20-04-with-netplan/
+
 
 ###  Hostname
 

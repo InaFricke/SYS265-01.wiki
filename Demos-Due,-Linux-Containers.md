@@ -247,9 +247,59 @@ Docker has configured packet forwarding on your base OS.  In this case, traffic 
 
 <img width="543" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/489c1e67-d84d-4205-985e-9240f31627b4">
 
+wget did not work. I painfully copied the compose.yaml file 
+
 2. `docker compose up -d`
 
+<img width="221" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/beedd952-4791-49c7-9e46-18af97dd7860">
+
 3. `docker ps`
+
+<img width="534" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/6656f878-13b8-46a4-bc80-f33e216c86ff">
+
+
+***
+
+### Problem:
+
+It is missing MySQL but maybe not because we named it mariadb:10.6.4-focal in correct I forgot to add image line
+
+<img width="394" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/76cfa043-e793-4b7e-97e1-6171ae8b1312">
+
+<img width="392" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/a60f36f5-83ce-49ff-a09e-46342971f3f7">
+
+I am still getting an error connection refused
+***
+
+ssh stopped working I had to add port 22
+maybe I need to add port 80 and 8000?
+
+<img width="272" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/89aca980-13d3-444a-93ac-d2771f4a0c38">
+
+<img width="246" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/466bca50-0e17-4bfe-a67d-cdb3388c2bf3">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 docker to work station through ssh 

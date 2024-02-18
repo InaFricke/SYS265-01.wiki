@@ -299,9 +299,8 @@ volumes:
 
 <img width="612" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/821e622b-4eba-436a-84b3-c413cf92adc7">
  
-5. visit docker01-ina//
-
-
+5. visit ( i was not doing this before could have been my only problem)
+http://docker01-ina/wp-admin/install.php
 
 
 

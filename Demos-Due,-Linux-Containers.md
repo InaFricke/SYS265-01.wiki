@@ -252,6 +252,70 @@ Docker has configured packet forwarding on your base OS.  In this case, traffic 
 
 # Dockerized Wordpress
 
+downloaded putty
+
+1. `mkdir wordpress`
+
+2. nano compose.yml
+
+shift + right click
+
+Figure out how to format code block
+services:
+  db:
+    # We use a mariadb image which supports both amd64 & arm64 architecture
+    image: mariadb:10.6.4-focal
+    # If you really want to use MySQL, uncomment the following line
+    #image: mysql:8.0.27
+    command: '--default-authentication-plugin=mysql_native_password'
+    volumes:
+      - db_data:/var/lib/mysql
+    restart: always
+    environment:
+      - MYSQL_ROOT_PASSWORD=somewordpress
+      - MYSQL_DATABASE=wordpress
+      - MYSQL_USER=wordpress
+      - MYSQL_PASSWORD=wordpress
+    expose:
+      - 3306
+      - 33060
+  wordpress:
+    image: wordpress:latest
+    ports:
+      - 80:80
+    restart: always
+    environment:
+      - WORDPRESS_DB_HOST=db
+      - WORDPRESS_DB_USER=wordpress
+      - WORDPRESS_DB_PASSWORD=wordpress
+      - WORDPRESS_DB_NAME=wordpress
+volumes:
+  db_data:
+
+
+3.  `docker compose up -d`
+  
+4. `docker ps`   
+
+<img width="612" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/821e622b-4eba-436a-84b3-c413cf92adc7">
+ 
+5. visit docker01-ina//
+
+
+
+
+
+
+
+
+
+
+
+
+
+***
+Failed steps + Remediation + troubleshooting
+
 1. `wget https://github.com/docker/awesome-compose/blob/master/wordpress-mysql/compose.yaml`
 
 <img width="543" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/489c1e67-d84d-4205-985e-9240f31627b4">
@@ -290,41 +354,30 @@ maybe I need to add port 80 and 8000?
 <img width="246" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/466bca50-0e17-4bfe-a67d-cdb3388c2bf3">
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-docker to work station through ssh 
-
-in wks get the download
-
-research commands that allow you to copy from destination to original machine 
-
-or secure copy 
 ### Do a webapp (hub.docker.com)
 
 - kali?
 -alpine
 
-image + yaml file
 
-get image running and then modify the yaml file 
+### Retry Wordpress
+
+1. sudo rm compose.yaml
+
+2. should not have done this made it impossible to remove containers without work!!!
+
+`docker stop <Container_ID>`
+
+`docker rm <Container_ID>`
+
+https://www.ibm.com/docs/en/cloud-paks/cp-management/2.3.x?topic=monitoring-removing-data-collector-docker-container-kubernetes-pod
+
+
+
+
+
+
+
+
+
+

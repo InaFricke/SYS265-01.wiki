@@ -302,6 +302,32 @@ volumes:
 5. visit ( i was not doing this before could have been my only problem)
 http://docker01-ina/wp-admin/install.php
 
+6. Username: Ina PW: Roxi
+<img width="371" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/fe718e3b-ec05-404c-a6b0-2a1ee9f160f8">
+
+7. create new page and publish it
+
+<img width="956" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/c36afcf4-7564-47ee-a7ef-380786671b0e">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

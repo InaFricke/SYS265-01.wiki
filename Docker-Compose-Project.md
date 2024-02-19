@@ -1,3 +1,30 @@
+# Take Wordpress container down
+
+1. ` docker compose down` (don't want to mess with port 80)
+
+2. mkdir bitnami
+
+3. cd bitnami
+
+4. nano compose.yaml
+
+5. 
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/0a5c24ac-3450-4de4-b4b1-dc9a0a1a8937)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Mongo
 
 Link to dockerhub resource

@@ -307,6 +307,8 @@ http://docker01-ina/wp-admin/install.php
 
 7. create new page and publish it
 
+http://docker01-ina/roxi-rules-sys265/
+
 <img width="956" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/c36afcf4-7564-47ee-a7ef-380786671b0e">
 
 

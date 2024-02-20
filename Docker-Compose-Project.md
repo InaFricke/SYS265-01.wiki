@@ -1,56 +1,79 @@
-# Take Wordpress container down
 
-1. ` docker compose down` (don't want to mess with port 80)
+Source: https://linuxiac.com/how-to-set-up-lemp-stack-with-docker-compose/
 
-2. mkdir bitnami
+# Docker Build
 
-3. cd bitnami
+1. docker compose version
 
-4. nano compose.yaml
+to check that I have it and it is up to date with build instructions
 
-5. 
+2. Intended File structure
 
-![image](https://github.com/InaFricke/SYS265-01/assets/112408740/0a5c24ac-3450-4de4-b4b1-dc9a0a1a8937)
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/99e2b0c4-9bf9-4064-93ad-d41bdf60840d)
 
+3. Forming structure
 
+`mkdir lemp`
 
+`cd lemp`
 
+`mkdir nginx-conf`
 
+`mkdir php-files`
 
-https://linuxiac.com/how-to-set-up-lemp-stack-with-docker-compose/
+4. In lemp directory
 
+`nano docker-compose.yml`
 
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/852d8a61-74f6-48c1-8111-80725a246ee5)
 
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/0babc8d8-8171-4b4b-ab91-cdd7eba6fc3b)
 
+`ctrl o`
 
+`ctrl x`
 
+5. create php-dockerfile
 
-
-# Mongo
-
-Link to dockerhub resource
-
-https://hub.docker.com/_/mongo
-
-
-***
-
-1. Rename and move compose.yml to usedwp.yml
-
-2. Name yml file `stack.yml`
-
-<img width="422" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/81fb1615-3fde-4440-bc8a-7804d8fea485">
+`nano php-dockerfile`
 
 
-3. `docker-compose -f stack.yml up`
 
-4. confirm firewall is open for 8081 
 
-`sudo ufw allow 8081/tcp`
 
-`sudo ufw reload'
 
-4. once initialized visit http://docker01-ina:8081
+
+
+Error:
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/8891eaf6-7a88-464b-b238-070060a01ec8)
+
+Solution: `docker compose up --build`
+
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/79652b56-8b14-4c2a-937a-a718b3ce4117)
+
+
+# My changes
+
+I added the root password.
+
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/315ad8a1-56c2-44f4-91f5-144b3930ed35)
+
+
+
+### Not sure how to solve this error
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/022e628a-084a-4584-b4cb-687e91d33774)
+
+
+
+
+
+
+
+
 
 
 

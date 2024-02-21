@@ -25,6 +25,58 @@ to check that I have it and it is up to date with build instructions
 
 `nano docker-compose.yml`
 
+```version: '3.8'
+
+# Services
+services:
+
+    # PHP Service
+    php:
+        build:
+            dockerfile: php-dockerfile
+        volumes:
+            - './php-files:/var/www/html'
+        depends_on:
+            - mariadb
+
+    # Nginx Service
+    nginx:
+        image: nginx:latest
+        ports:
+            - 80:80
+        links:
+            - 'php'
+        volumes:
+            - './php-files:/var/www/html'
+            - './nginx-conf:/etc/nginx/conf.d'
+        depends_on:
+            - php
+
+    # MariaDB Service
+    mariadb:
+        image: mariadb:10.9
+        environment:
+            MYSQL_ROOT_PASSWORD: your_password
+        volumes:
+            - mysqldata:/var/lib/mysql
+
+    # phpMyAdmin Service
+    phpmyadmin:
+        image: phpmyadmin/phpmyadmin:latest
+        ports:
+            - 8080:80
+        environment:
+            PMA_HOST: mariadb
+        depends_on:
+            - mariadb
+
+# Volumes
+volumes:
+
+  mysqldata: 
+```
+
+
 `ctrl o`
 
 `ctrl x`
@@ -32,6 +84,18 @@ to check that I have it and it is up to date with build instructions
 ### 5. In lemp directory create php-dockerfile
 
 `nano php-dockerfile`
+
+```FROM php:8.1-fpm
+
+# Installing dependencies for the PHP modules
+RUN apt-get update && \
+    apt-get install -y zip libzip-dev libpng-dev
+
+# Installing additional PHP modules
+RUN docker-php-ext-install mysqli pdo pdo_mysql gd zip
+```
+
+
 
 `ctrl o`
 
@@ -41,6 +105,10 @@ to check that I have it and it is up to date with build instructions
 
 `nano index.php`
 
+```<?php phpinfo(); ?>```
+
+
+
 `ctrl o`
 
 `ctrl x`
@@ -48,6 +116,29 @@ to check that I have it and it is up to date with build instructions
 ### 7. In lemp/nginx-conf
 
 `nano nginx.conf`
+
+```server {
+    listen 80 default_server;
+    listen [::]:80 default_server;
+    
+    server_name localhost;
+
+    root /var/www/html;
+    index index.php index.html;
+
+    location / {
+        try_files $uri $uri/ /index.php?$args;
+    }
+
+    location ~* \.php$ {
+        fastcgi_pass php:9000;
+        include fastcgi_params;
+        fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+        fastcgi_param SCRIPT_NAME $fastcgi_script_name;
+    }
+}
+```
+
 
 `ctrl o`
 
@@ -57,7 +148,16 @@ to check that I have it and it is up to date with build instructions
 
 I replaced  `your_password` with `RoxiRUlesTheWorld` next to the directive `MYSQL_ROOT_PASSWORD`
 
-![image](https://github.com/InaFricke/SYS265-01/assets/112408740/4f3094df-d96d-4778-aaa2-f0412005daaa)
+
+```# MariaDB Service
+    mariadb:
+        image: mariadb:10.9
+        environment:
+            MYSQL_ROOT_PASSWORD: RoxiRulesTheWorld
+        volumes:
+            - mysqldata:/var/lib/mysql
+```
+
 
 ### 9. build and start-up
 

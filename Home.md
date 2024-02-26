@@ -7,6 +7,8 @@
 
 [[Demos Due, Linux Containers]]
 
+[[Docker Compose Project]]
+
 [[Git Deep Dive + Securing SSH]]
 
 [[Automation]]

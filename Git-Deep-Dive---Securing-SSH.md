@@ -2,6 +2,8 @@
 
 `git add .` (adds the current directory)
 
+## Private key should not be seen on any other device besides docker
+
 ### add, commit, push
 
 ### Install git on docker01

@@ -12,6 +12,8 @@
 
 ![image](https://github.com/InaFricke/SYS265-01/assets/112408740/36d07dab-423b-4f62-aa3d-59b87ce66818)
 
+https://www.digitalocean.com/community/tutorials/how-to-install-git-on-ubuntu-22-04
+
 ### The clone
 
 1. 

@@ -59,3 +59,16 @@ https://docs.github.com/en/repositories/creating-and-managing-repositories/cloni
 
 ina@docker01-ina:~/GitClone/SYS265-01$ `git push origin main`
 
+
+### Git on mgmt01
+
+Was blocking downloads
+
+1. 
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/038030c2-346e-4f4f-a5cf-f2b40f025784)
+
+2. 
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/fc31d118-ec45-4e96-ba38-a9d3983f67c0)
+
+
+

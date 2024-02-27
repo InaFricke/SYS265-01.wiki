@@ -32,6 +32,16 @@ https://docs.github.com/en/repositories/creating-and-managing-repositories/cloni
 
 1. `GitClone/SYS265-01` is now my connection to github (Eastmans is Docker01)
 
-2. 
+2. add files to the directory I copied some and created one
+
+`cp file path file path to intended directory`
+
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/693078da-88cb-4b22-b900-8eb23d70c625)
+
+### Add, commit and push.
+
+1. token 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
+
 
 

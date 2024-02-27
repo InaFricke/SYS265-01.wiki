@@ -48,4 +48,7 @@ https://docs.github.com/en/repositories/creating-and-managing-repositories/cloni
 1. Token: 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
 
 
+3. ina@docker01-ina:~/GitClone/SYS265-01$ `git remote set-url origin https://InaFricke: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@github.com/InaFricke/SYS265-01.git`
+
+ina@docker01-ina:~/GitClone/SYS265-01$ `git push origin main`
 

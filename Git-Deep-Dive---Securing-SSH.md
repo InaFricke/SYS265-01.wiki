@@ -41,6 +41,13 @@ https://docs.github.com/en/repositories/creating-and-managing-repositories/cloni
 
 ### Add, commit and push.
 
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/51a3b600-dae7-421d-aedb-f8b9f4ad7a35)
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/6db67c20-a2d5-4a8c-8c9f-1644c739c14a)
+
+1. 
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/e9c38c70-dc2b-482f-a2d5-51aa70bd94de)
+
 1. Follow steps for [Creating a personal access token (classic)](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens#creating-a-personal-access-token-classic)
 
 ![image](https://github.com/InaFricke/SYS265-01/assets/112408740/f9c765bd-2f0b-4ff0-aed6-531a7b028821)

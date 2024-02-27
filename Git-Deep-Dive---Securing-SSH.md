@@ -41,7 +41,6 @@ https://docs.github.com/en/repositories/creating-and-managing-repositories/cloni
 
 ### Add, commit and push.
 
-1. token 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
-
+1. Token: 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
 
 

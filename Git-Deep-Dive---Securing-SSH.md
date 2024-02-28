@@ -1,5 +1,7 @@
 # Git Deep Dive + Securing SSH
 
+# Part 1
+
 `git add .` (adds the current directory)
 
 ## Private key should not be seen on any other device besides docker
@@ -60,7 +62,10 @@ https://docs.github.com/en/repositories/creating-and-managing-repositories/cloni
 ina@docker01-ina:~/GitClone/SYS265-01$ `git push origin main`
 
 
-### Git on mgmt01
+### Git on Windows
+
+Install the 64-bit version of Git on mgmt01 using defaults.
+
 
 Was blocking downloads
 
@@ -76,7 +81,100 @@ Was blocking downloads
 
 ![image](https://github.com/InaFricke/SYS265-01/assets/112408740/25391ff4-a524-4d31-b41a-e4e8197f9e1c)
 
-2. 
+2. After opening 
+
+
+```cd Desktop/```
+
+```git clone https://github.com/InaFricke/SYS265-01```
+
+```cd SYS265-01```
+
+### Modify your repo 
+
+Create a mgmt01 directory with a README.md file with some arbitrary content.
+
+```
+
+mkdir mgmt01
+
+cd mgmt01
+
+echo hostname >> README.md
+
+cat README.md
+
+```
+
+I acidently the echoed "hostname" and "mgmt01 conf" to the README.md
+
+##### Add, commit, and push to github.  
+
+```
+git add .
+
+git status
+
+git config user.name InaFricke
+
+git commit -m "mgmt01"
+
+```
+
+checked to see the directory was made
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/04af4faa-8f48-4498-9ae8-78efdc145f8c)
+
+created a new token called token2 in github
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/46b0c21b-dfde-45b0-8c60-6cf0894b4dae)
+
+linked it
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/a82a8aa4-f870-4675-af5c-93a4e7d63b71)
+
+``git push``
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/cdbd71e3-5a88-4f22-a2e2-49acf90e479e)
+
+Worked as expected!
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/0ed7d486-987a-4da6-90cc-0e598b680b1d)
+
+
+### Oops ... the intent was to put the actual hostname in the README file.
+
+1. nano README.md (delete the content)
+
+2. `echo $(hostname) >> README.md`
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/716e5432-bb78-48b9-b9a7-4456371a9108)
+
+3. 
+
+``` 
+git add .
+
+git commit -m "oops"
+
+git push
+
+```
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/a26bd7e7-669e-4f6f-b7e8-e25e842b8416)
+
+### Git pull
+
+Update docker01
+
+1. `git status`
+
+2. `git pull`
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/5ef2f223-1ac3-4379-8d84-e4979dffdea1)
+
+# Part 2
+
 
 
 

@@ -70,5 +70,13 @@ Was blocking downloads
 2. 
 ![image](https://github.com/InaFricke/SYS265-01/assets/112408740/fc31d118-ec45-4e96-ba38-a9d3983f67c0)
 
+### Clone your repo on mgmt01
+
+1. launch git bash
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/25391ff4-a524-4d31-b41a-e4e8197f9e1c)
+
+2. 
+
 
 

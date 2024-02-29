@@ -231,8 +231,19 @@ sudo git remote set-url origin https://InaFricke:ghp_xRqc8vn7P0ugOHaRgThFuD006ec
 FAIL 403 error wtf
 sudo git push
 
+1. chmod +x test.sh
+2. 
+put commands in and comment them out
+3. engage the user 
+echo "who is currently logged in?"
 
+4. echo (for spacing) or pre and post
 
+./ test.sh
+
+prompting
+
+$
 
 
 

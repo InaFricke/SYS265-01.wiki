@@ -175,6 +175,39 @@ Update docker01
 
 # Part 2
 
+### Installing git
+
+1. on web01-ina `sudo yum install git`
+
+2. should say complete
+
+### Clone your tech journal to web01
+
+1. sudo git clone https://github.com/InaFricke/SYS265-01
+
+2. should say complete
+
+3. run `ls` to check cd `SYS265-01`
+
+4.
+<img width="369" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/b804c0e2-bc18-4107-a76b-d1b614877f14">
+
+### Organize and push changes
+
+Let's organize our local repository a bit and then push the changes up to github.  We are going to create a few directories and a shell script called secure-ssh.sh
+
+1. in SYS265-01 ` sudo mkdir linux`
+
+2.
+
+```cd linux```
+
+```sudo mkdir public-keys```
+
+```sudo mkdir ubuntu```
+
+
+
 
 
 

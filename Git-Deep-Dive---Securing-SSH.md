@@ -206,6 +206,33 @@ Let's organize our local repository a bit and then push the changes up to github
 
 ```sudo mkdir ubuntu```
 
+``` cd ubuntu```
+
+3.  Make secure-ssh.sh file
+
+```
+sudo nano secure-ssh.sh
+
+sudo chmod +x secure-ssh.sh
+
+cat secure-ssh.sh
+
+```
+
+4. add commit push (make new token)
+
+sudo git add .
+
+sudo git commit -m "web"
+
+sudo git remote set-url origin https://InaFricke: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@github.com/InaFricke/SYS265-01.git
+
+
+FAIL 403 error wtf
+sudo git push
+
+
+
 
 
 

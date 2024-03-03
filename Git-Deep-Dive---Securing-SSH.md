@@ -198,6 +198,8 @@ Let's organize our local repository a bit and then push the changes up to github
 
 1. in SYS265-01 ` sudo mkdir linux`
 
+I made a change in directory name
+
 2.
 
 ```cd linux```
@@ -221,15 +223,25 @@ cat secure-ssh.sh
 
 4. add commit push (make new token)
 
-sudo git add .
+`sudo git add .`
 
-sudo git commit -m "web"
+`sudo git commit -m "web"`
 
-sudo git remote set-url origin https://InaFricke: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@github.com/InaFricke/SYS265-01.git
+After many errors, I switched to putty and copied the token in. I also selected all possible privileges on the token
+
+<img width="483" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/1b8455c6-7976-4cf9-b8d0-e71c67272974">
+
+`sudo git push origin`
+
+<img width="565" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/d38143be-45d4-48e8-bfea-86a3780979c5">
 
 
-FAIL 403 error wtf
-sudo git push
+
+
+
+
+
+
 
 1. chmod +x test.sh
 2. 

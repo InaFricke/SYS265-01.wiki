@@ -236,6 +236,51 @@ After many errors, I switched to putty and copied the token in. I also selected 
 <img width="565" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/d38143be-45d4-48e8-bfea-86a3780979c5">
 
 
+### RSA Key Pair
+
+Create an RSA Keypair on web01, with no passphrase required.  Copy the PUBLIC key to the local repo, see the last two lines.
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/b12dff06-14e1-4035-8407-ca38c26e93e6)
+
+1. `ssh-keygen -t rsa -C "sys265"`
+
+2. no password
+
+3. `sudo cp ~/.ssh/id_rsa.pub .`
+
+4. `sudo git add .`
+
+5. `sudo git commit -m "public key"`
+
+6. `sudo git push`
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/b0d5653b-9801-462f-b7f1-42383db9e08b)
+
+### Git Pull on Docker
+
+`git status`
+
+`git pull`
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/d13bfa27-b5ee-40cc-a940-ab87352fd1a6)
+
+### Script
+
+The following screenshot shows the manual creation of a user that can only login via RSA Private Key. You are going to need to figure out how to create such a user using a script. In this case, SYS265 is the created user.
+
+
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/2e295999-01b8-459d-b4cf-4ce5e8f0ce51)
+
+
+
+
+
+
+
+
+
+
 
 
 

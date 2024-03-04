@@ -9,7 +9,9 @@
 
 [[Docker Compose Project]]
 
-[[Git Deep Dive + Securing SSH]]
+[[1 Git Deep Dive + Securing SSH]]
+
+[[2 Git Deep Dive + Securing SSH]]
 
 [[Automation]]
 

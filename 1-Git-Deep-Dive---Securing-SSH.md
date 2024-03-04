@@ -256,7 +256,7 @@ Create an RSA Keypair on web01, with no passphrase required.  Copy the PUBLIC ke
 
 ![image](https://github.com/InaFricke/SYS265-01/assets/112408740/b0d5653b-9801-462f-b7f1-42383db9e08b)
 
-### Git Pull on Docker
+### Git Pull on Docker 
 
 `git status`
 
@@ -264,17 +264,39 @@ Create an RSA Keypair on web01, with no passphrase required.  Copy the PUBLIC ke
 
 ![image](https://github.com/InaFricke/SYS265-01/assets/112408740/d13bfa27-b5ee-40cc-a940-ab87352fd1a6)
 
+
+### manual user and directory add
+
+#### Created a lot of test users `rm -rf (directory)`
+
+
+`sudo useradd -m -d /home/roxi2 -s /bin/bash sys265`
+
+`sudo mkdir /home/roxi2/.ssh`
+
+GitClone~ `sudo cp /SYS265-01/linux/public-keys/id_rsa.pub /home/roxi2/.ssh/authorized_keys`
+
+`sudo chmod 700 /home/roxi2/.ssh`
+
+`sudo chmod 600 /home/roxi2/.ssh/authorized_keys`
+
+`sudo chown -R roxi2:roxi2 /home/roxi2/.ssh`
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/47375d56-7831-47cd-a1d5-2e7cc6a2c4cf)
+
+#### Check that it worked passwordless ssh from web01
+
+The screenshot below shows successful passwordless ssh from web01-ina into docker01 as roxi2.
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/782535d3-bf80-48f0-a6a2-1b4ba9e1bf5b)
+
 ### Script
 
 The following screenshot shows the manual creation of a user that can only login via RSA Private Key. You are going to need to figure out how to create such a user using a script. In this case, SYS265 is the created user.
 
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/c6ce037b-8c87-43eb-b861-f31e28b9ff30)
 
-
-![image](https://github.com/InaFricke/SYS265-01/assets/112408740/2e295999-01b8-459d-b4cf-4ce5e8f0ce51)
-
-### manual user and directory add
-
-`rm -rf (directory)`
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/2d67135d-3e9a-4424-bd80-b1eb094b2bb7)
 
 
 

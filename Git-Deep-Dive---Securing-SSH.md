@@ -272,7 +272,9 @@ The following screenshot shows the manual creation of a user that can only login
 
 ![image](https://github.com/InaFricke/SYS265-01/assets/112408740/2e295999-01b8-459d-b4cf-4ce5e8f0ce51)
 
+### manual user and directory add
 
+`rm -rf (directory)`
 
 
 

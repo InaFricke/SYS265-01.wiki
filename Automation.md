@@ -202,4 +202,33 @@ I am not sure why their users are different. Thes screenshot below shows 3 execu
 
 ![image](https://github.com/InaFricke/SYS265-01/assets/112408740/55f98049-cc37-48a5-a2ca-e32addac4d8b)
 
+### Update your inventory to categorize your ansible2 host by type.  Then test ping against just the hosts under the [webmin] tag
 
+1. vi inventory.txt
+
+add [webmin] under ansible01
+
+2. cat inventory.txt
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/1bd55beb-bc9a-4ffa-b8da-090f3d1dde06)
+
+3. `ansible webmin -m ping -i inventory.txt`
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/b6b40cff-6acc-4c6a-9e82-cb48a3c3777e)
+
+
+# webmin playbook installation
+
+Ansible galaxy is similar to Docker Hub and contains a rich set of Ansible scripts. Below is a relatively simple script that installs an administration tool on our Centos server.
+
+1. `ansible-galaxy install semuadmin.webmin -p roles/`
+
+2. `ls roles/`
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/85b3f75b-1b7d-4faf-880d-908d840f69d9)
+
+### Configure the inventory 
+
+ansible2 is in the webmin group
+
+Create a playbook called webmin.yml within the roles directory that has the displayed content. Recall that there are 2 OS families in play for ansible here: Redhat and Rocky (syntax hint). Don't use tabs, use two spaces for indentation. 

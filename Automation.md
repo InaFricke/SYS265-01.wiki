@@ -136,4 +136,20 @@ The screenshot below shows that I was able switch from my named user ina to depl
 ![image](https://github.com/InaFricke/SYS265-01/assets/112408740/eb56cd10-ec96-409f-8249-1409fc0bb651)
 
 
+# RSA KeyPair
 
+1. enter deployer
+
+2. 
+``` 
+
+ssh-keygen
+
+(/home/deployer/.ssh/id_rsa /home/deployer/.ssh/id_rsa.pub PW Roxi)
+
+eval $(ssh-agent)       -Agent pid 10214
+
+ssh-add -t 14400
+
+
+```

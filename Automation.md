@@ -233,6 +233,13 @@ ansible2 is in the webmin group
 
 Create a playbook called webmin.yml within the roles directory that has the displayed content. Recall that there are 2 OS families in play for ansible here: Redhat and Rocky (syntax hint). Don't use tabs, use two spaces for indentation. 
 
+1. cd roles/semuadmin.webmin/tasks
+
+2. vi webmin.yml
+
+3. change from redhat to rocky
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/cf093649-5cf5-4331-b883-7a4fa6ff577b)
 
 1. cd roles/
 

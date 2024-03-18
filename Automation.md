@@ -246,3 +246,20 @@ Create a playbook called webmin.yml within the roles directory that has the disp
 2. vi webmin.yml
 
 ![image](https://github.com/InaFricke/SYS265-01/assets/112408740/750d7e9b-4cad-4249-a7c9-4b5b8f26b5ae)
+
+
+
+# Back track
+
+1. sudo rm -r both files/directory
+
+exp 
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/9adadcd4-b47b-4cfb-8f3d-0e9bc2f96f37)
+
+2. 
+
+
+
+
+
+check thatsudoesrs.d files is on all boxes

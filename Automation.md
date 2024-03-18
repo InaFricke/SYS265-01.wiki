@@ -141,17 +141,65 @@ The screenshot below shows that I was able switch from my named user ina to depl
 1. enter deployer
 
 2. 
+
 ``` 
 
 ssh-keygen
 
 (/home/deployer/.ssh/id_rsa /home/deployer/.ssh/id_rsa.pub PW Roxi)
 
-ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@ansible01
+ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@ansible01-ina
 
-eval $(ssh-agent)       -Agent pid 10214
+ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@ansible01-ina
+
+```
+Should get this message
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/1539b35a-e81c-4bd6-a6a0-7d60bf86aeda)
+
+
+ssh-agent allows you to decrypt your private key, in this case for 4 hours so that you only have to type your passphrase once every four hours. The eval command will test to see if ssh-agent is running, and if not, it will run it.
+
+
+``` 
+
+eval $(ssh-agent)       -Agent pid 10574
 
 ssh-add -t 14400
 
+```
+
+test to prove it is working
+
+`ssh ansible 01-ina`
+
+`sudo -i`
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/d16d6087-7911-4555-8ec5-9232cb2ec66a)
+
+I was able to passwordlessly ssh into ansible01-ina and ansible02-ina as deployer. Once on I was able to elevate to root without a password on each system.
+
+# First run
 
 ```
+mkdir -p ansible/roles
+
+cd ansible/
+
+echo ansible01-ina >> inventory.txt
+
+echo ansible02-ina >> inventory.txt
+
+cat inventory.txt
+
+ansible all -m ping -i inventory.txt
+
+```
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/177a6e2e-e238-442d-8a88-31e0425b7de9)
+
+I am not sure why their users are different. Thes screenshot below shows 3 executed commands that are not ID. I ran Hostname, users and groups. -i stands for inventory and -a stands for module arguments. 
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/55f98049-cc37-48a5-a2ca-e32addac4d8b)
+
+

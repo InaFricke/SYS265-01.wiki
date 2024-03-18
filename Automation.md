@@ -147,6 +147,8 @@ ssh-keygen
 
 (/home/deployer/.ssh/id_rsa /home/deployer/.ssh/id_rsa.pub PW Roxi)
 
+ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@ansible01
+
 eval $(ssh-agent)       -Agent pid 10214
 
 ssh-add -t 14400

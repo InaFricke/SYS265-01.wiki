@@ -232,3 +232,10 @@ Ansible galaxy is similar to Docker Hub and contains a rich set of Ansible scrip
 ansible2 is in the webmin group
 
 Create a playbook called webmin.yml within the roles directory that has the displayed content. Recall that there are 2 OS families in play for ansible here: Redhat and Rocky (syntax hint). Don't use tabs, use two spaces for indentation. 
+
+
+1. cd roles/
+
+2. vi webmin.yml
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/750d7e9b-4cad-4249-a7c9-4b5b8f26b5ae)

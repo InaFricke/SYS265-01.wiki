@@ -74,7 +74,39 @@ Putty
 
 ![image](https://github.com/InaFricke/SYS265-01/assets/112408740/dd7d3f10-3025-4162-9c17-675c2bc2df82)
 
+Issue:
+1. Resolve by enabling
+
 ![image](https://github.com/InaFricke/SYS265-01/assets/112408740/3fd5f182-a4ab-40d0-8a15-2d81c2e1511b)
+
+2. Must put in the full file path \\mgmt01-ina.ina.local\software
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/df5ec975-7e3e-47d5-84f5-43886d220572)
+
+### GPO
+
+Via the Group Policy Management feature on MGMT (You may need to install this), create a new GPO named ‘Deploy SW’ within the Software Deploy OU.
+
+1. Under features Select GPO (near the top)
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/d7ad818b-f23f-47be-b7a8-d4455a50a7e6)
+
+
+***
+
+1. Tools, Group policy management
+
+2. expand forest and right click software deployment, select new gpo and lick it here
+
+3. Name it deploy software
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/0084afa0-68cf-4897-9de7-932448ea8844)
+
+***
+
+Edit the new GPO by creating a new Software installation, and assign Putty’s .msi package to deploy.
+
+1. right click and edit
 
 
 

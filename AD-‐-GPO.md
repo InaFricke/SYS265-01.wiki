@@ -123,6 +123,11 @@ package
 
 A completed assigned package should look like below. Then close the GPO Management Editor.
 
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/824c600a-f7fb-4ffd-8a50-8c45b0fa72fc)
+
+
+
 ### Install putty on WKS
 
 1. Uninstall putty
@@ -133,7 +138,12 @@ A completed assigned package should look like below. Then close the GPO Manageme
 
 ![image](https://github.com/InaFricke/SYS265-01/assets/112408740/84d10191-6ceb-4600-ae62-d913209a4b44)
 
+Voila!!!!
 
-![image](https://github.com/InaFricke/SYS265-01/assets/112408740/824c600a-f7fb-4ffd-8a50-8c45b0fa72fc)
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/33b97f2f-15e2-48a7-a58f-c4e29b284385)
 
+### Event Logs
 
+1. tools then event log, windows logs, system,
+
+cannot find using filter or powershell

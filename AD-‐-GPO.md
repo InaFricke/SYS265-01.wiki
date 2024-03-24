@@ -106,7 +106,34 @@ Via the Group Policy Management feature on MGMT (You may need to install this), 
 
 Edit the new GPO by creating a new Software installation, and assign Putty’s .msi package to deploy.
 
-1. right click and edit
+1. right click Deploy SW and edit
 
+`computer config`
+
+`policy`
+
+`software settings`
+
+2. right click software installation then select new
+
+package
+
+3. enter //mgmt01-ina.ina.local and select share then the putty installer
+
+
+A completed assigned package should look like below. Then close the GPO Management Editor.
+
+### Install putty on WKS
+
+1. Uninstall putty
+
+2. `gupdate /force'
+
+3. Y to allow restart
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/84d10191-6ceb-4600-ae62-d913209a4b44)
+
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/824c600a-f7fb-4ffd-8a50-8c45b0fa72fc)
 
 

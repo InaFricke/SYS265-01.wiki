@@ -48,4 +48,6 @@ ina.local
 
 administrator (PW: RoxiRules!)
 
+HappySky11 ina.fricke-adm RoxiRules11! Administrator
+
 7. Change computer name before restarting

@@ -146,4 +146,11 @@ Voila!!!!
 
 1. tools then event log, windows logs, system,
 
-cannot find using filter or powershell
+#### Powershell
+
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/52c52551-f995-4213-978f-aa6f8defb800)
+
+![image](https://github.com/InaFricke/SYS265-01/assets/112408740/141261ae-b00f-48d6-a991-6899678d9e33)
+
+

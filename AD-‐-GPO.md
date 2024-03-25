@@ -150,8 +150,11 @@ I will complete when I find it.
 
 #### Powershell
 
+`Get-EventLog -LogName System -Newest 15`
 
 ![image](https://github.com/InaFricke/SYS265-01/assets/112408740/52c52551-f995-4213-978f-aa6f8defb800)
+
+`Get-EventLog -LogName System -InstanceID 302`
 
 ![image](https://github.com/InaFricke/SYS265-01/assets/112408740/141261ae-b00f-48d6-a991-6899678d9e33)
 

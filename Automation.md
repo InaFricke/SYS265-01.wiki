@@ -259,7 +259,7 @@ exp
 <img width="506" alt="image" src="https://github.com/InaFricke/SYS265-01/assets/112408740/01b58831-f8c4-4a38-a663-959c38af1b12">
 
 
-2. 
+2. missing the roles link to account name. 
 
 
 
